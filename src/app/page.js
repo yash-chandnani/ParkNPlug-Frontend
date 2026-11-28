@@ -6,6 +6,7 @@ import HowItWorks from "@/components/home/HowItWorks";
 import EvBand from "@/components/home/EvBand";
 import About from "@/components/home/About";
 import CtaBand from "@/components/home/CtaBand";
+export const dynamic = "force-dynamic";
 
 export default function HomePage() {
   return (
